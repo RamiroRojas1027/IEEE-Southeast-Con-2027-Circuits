@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Mega_Starter_Kit") (type "KiCad") (uri "${KIPRJMOD}/Mega_Starter_Kit.kicad_sym") (options "") (descr ""))
+)

@@ -253,7 +253,9 @@
   },
   "libraries": {
     "pinned_footprint_libs": [],
-    "pinned_symbol_libs": []
+    "pinned_symbol_libs": [
+      "Mega_Starter_Kit"
+    ]
   },
   "meta": {
     "filename": "Circuit Schematic.kicad_pro",
@@ -416,7 +418,7 @@
         "uuid": "7d205088-5cfb-4fd8-a996-3ed0435446b8"
       }
     ],
-    "used_designators": "D1-3,K1,C1-2,Q1-2,RV1,TH1,R1-2,SW1-2,DS1-2,U1-4,M1-3,BZ1",
+    "used_designators": "D1-3,K1,C1-2,Q1-2,RV1,TH1,R1-2,Joystick1,SW1-2,DS1-2,Water1,U1-5,M1-3,BZ1-2,ESP1,T_SW1,M_SW1,Sound1,LCD1,RFID1,Gyro1,Ultrasonic1,Driver1,Rotary1,Matrix1,Motion1,RTC1,S1,IR1",
     "variants": []
   },
   "sheets": [
